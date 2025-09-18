@@ -1,0 +1,33 @@
+header{
+    border: 1px solid black;
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: yellow;
+}
+#logo{
+    border: 1px solid red;width: 20%;float: left;
+}
+#logo img{
+    width: 50%;
+}
+#header{
+    border: 1px solid blue;
+    width: 60%;
+    float: left;
+}
+nav{
+    background-color: rgb(11, 0, 63);
+}
+nav ul{
+    list-style-type: none;
+    display: inline-block;
+    width: 100%;
+}
+nav ul li{
+    float: left;
+    margin-right: 2%;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}

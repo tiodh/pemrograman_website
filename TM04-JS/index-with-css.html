@@ -1,0 +1,61 @@
+<html>
+    <head>
+        <link href="assets/style.css" rel="stylesheet" />
+    </head>
+    <body>
+
+        <header>
+            <div id="logo">
+                <img src="assets/images/logo.png"/>
+            </div>
+            <div id="header">
+                <h1>UNIVERSITAS JEMBER</h1>
+            </div>
+            <div style="clear: both;"></div>
+        </header>
+
+        <nav>
+            Dengan CSS
+            <ul>
+                <li>
+                    <a onclick="alert('HOME');" href="?">HOME</a>
+                </li>
+                <li>
+                    <a href="?">PSSI</a>
+                </li>
+                <li>
+                    <a href="?">PSTI</a>
+                </li>
+                <li>
+                    <a href="?">PSIF</a>
+                </li>
+            </ul>
+        </nav>
+
+        <aside style="border: 1px solid black">
+            ASIDE
+        </aside>
+
+        <div style="border: 1px solid black">
+            DIV
+            <button id="btn" class="btn" > ini bukan button</button>
+        </div>
+
+        <footer style="border: 1px solid black">
+            FOOTERS
+        </footer>
+
+    </body>
+    <script>
+        var li = document.getElementById("btn");
+        li.innerHTML = "ini button";
+
+        // var conf = confirm("Apakah anda yakin?");
+        // if(conf){
+        //     window.location.href = 'http://unej.ac.id';
+        // }
+
+        var name = prompt("Masukkan nama anda: ");
+        alert(name);
+    </script>
+</html>
